@@ -18,6 +18,7 @@
 | `essential-tremor.md` | 原發性顫抖症 | `doc/articles/essential-tremor.md` |
 | `degenerative-lumbar-spondylolisthesis.md` | 退化性腰椎滑脫症 | `doc/articles/degenerative-lumbar-spondylolisthesis.md` |
 | `meningioma.md` | 腦膜瘤 | `doc/articles/meningioma.md` |
+| `spinal-epidural-abscess.md` | 脊椎硬膜外膿瘍 | `doc/articles/spinal-epidural-abscess.md` |
 
 ## 檔頭格式
 
